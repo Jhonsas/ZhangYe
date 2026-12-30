@@ -1,0 +1,37 @@
+# User data, backups and exports
+*.sqlite*
+*.db
+*.db-*
+*.bak
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.zip
+*.tmp
+*.log
+Backups/
+Start/
+Attachments/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.pdf
+!docs/overview.png
+!docs/ledger.png
+
+# Generated builds and local tools
+dist/
+bin/
+obj/
+*.exe
+*.pdb
+*.dll
+*.user
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
